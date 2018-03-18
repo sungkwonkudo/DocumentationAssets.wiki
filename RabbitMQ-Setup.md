@@ -47,7 +47,7 @@ Exchanges, queues, and keys can be made using the GUI that RabbitMQ provides or 
 Go to the Exchange tab.
 
 At the bottom, there is an option to add a new Exchange. Give the exchange a name, set the type to topic(topic is Hydra’s exchange type). Do not change the other fields. 
-![Exchange](https://github.com/sungkwonkudo/DocumentationAssets/blob/master/AddExchange.png)
+![Exchange](https://github.com/sungkwonkudo/DocumentationAssets/blob/master/RabbitMQImages/AddExchange.png)
 
 Click Add Exchange.
 
@@ -55,7 +55,7 @@ Click Add Exchange.
 Go to the Queue Tab.
 
 At the bottom, there is an option to add a new Queue. Give the queue a name, do not change the other fields. 
-![Queue](https://github.com/sungkwonkudo/DocumentationAssets/blob/master/AddQueue.png)
+![Queue](https://github.com/sungkwonkudo/DocumentationAssets/blob/master/RabbitMQImages/AddQueue.png)
 
 Click Add Queue.
 
@@ -63,5 +63,5 @@ Click Add Queue.
 Binding can be done through both the Queue and the Exchange tabs. Queues and Exchanges have a many-to-many relationship, and this can be managed through the GUI accordingly. Both the Queue and the Exchange must exist before attempting to bind them.
 
 _From Queue_
-![QueueBind](https://github.com/sungkwonkudo/DocumentationAssets/blob/master/QueueBinding.png)
+![QueueBind](https://github.com/sungkwonkudo/DocumentationAssets/blob/master/RabbitMQImages/QueueBinding.png)
 
