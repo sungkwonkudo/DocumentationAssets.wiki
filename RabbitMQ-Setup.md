@@ -28,6 +28,8 @@ Hydra was set up through the following steps. These are not specific to the Hydr
 1. [Create a message sender]
 1. [Send message]
 
+***
+
 ## 1. Create a RabbitMQ server
 RabbitMQ is run on a separate server from all the services. As long as the host and port are provided and the versioning is correct, RabbitMQ can be run both locally and remotely. 
 
@@ -35,6 +37,8 @@ Hydra has a RabbitMQ server on EC2 using Docker. A separate messaging server can
 
 RabbitMQ Setup using Docker and EC2:
 https://github.com/revaturelabs/hydra-config-service/blob/dev/src/main/resources/rabbitmq/RabbitMQ%20Documentation.pdf
+
+***
 
 ## 2. Set up an exchange, queue, and routing key
 Exchanges, queues, and keys can be made using the GUI that RabbitMQ provides or programmatically using RabbitListenerConfigurer. For the purpose of this setup, the GUI is used.
