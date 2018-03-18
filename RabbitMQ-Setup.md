@@ -4,7 +4,7 @@ Erlang: 20.2.4
 
 Date Written: 3/18/2018
 
-For specific methods and classes used in RabbitMQ, see [RabbitMQ Usage](https://github.com/sungkwonkudo/DocumentationAssets/wiki/RabbitMQ-Usage)
+For specific methods and classes used in RabbitMQ, see [RabbitMQ Usage](./RabbitMQ-Usage)
 
 RabbitMQ is the messaging broker software used in Hydra. It is a server that takes messages, puts them into “Exchanges”, and send them to a “Queue” that microservice(s) listen to and consume. Exchanges are analogous to post offices since these are where messages are sent. Queues are somewhat analogous to a mailbox which receives these messages; services can get the message at any time they want or constantly listen for the next message. RabbitMQ corresponds to the entire postal system.
 
