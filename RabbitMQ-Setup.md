@@ -22,8 +22,8 @@ RabbitMQ is the messaging broker software used in Hydra. It is a server that tak
 Hydra was set up through the following steps. These are not specific to the Hydra ecosystem, and can be used to set up a RabbitMQ server for testing, experimental, and educational purposes. 
 
 ## Setup Overview
-1. [Create a RabbitMQ server](#create-a-rabbitmq-server)
-1. [Set up an exchange, queue, and routing key](#set-up-an-exchange-queue-and-routing-key)
+1. [Create a RabbitMQ server](#1-create-a-rabbitmq-server)
+1. [Set up an exchange, queue, and routing key](#2-set-up-an-exchange-queue-and-routing-key)
 1. [Create a message receiver]
 1. [Create a message sender]
 1. [Send message]
