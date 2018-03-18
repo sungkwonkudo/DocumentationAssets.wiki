@@ -1,5 +1,7 @@
 RabbitMQ version: 3.7.4
+
 Erlang: 20.2.4
+
 Date Written: 3/18/2018
 
 For specific methods and classes used in RabbitMQ, see [RabbitMQ Usage](https://github.com/sungkwonkudo/DocumentationAssets/wiki/RabbitMQ-Usage)
