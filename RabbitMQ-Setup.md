@@ -61,6 +61,7 @@ Click Add Queue.
 
 ### 2.3 Bind the Queue to an Exchange
 Binding can be done through both the Queue and the Exchange tabs. Queues and Exchanges have a many-to-many relationship, and this can be managed through the GUI accordingly. Both the Queue and the Exchange must exist before attempting to bind them.
+
 _From Queue_
 ![QueueBind](https://github.com/sungkwonkudo/DocumentationAssets/blob/master/QueueBinding.png)
 
