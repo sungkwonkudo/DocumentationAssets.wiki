@@ -37,7 +37,7 @@ RabbitMQ Setup using Docker and EC2:
 https://github.com/revaturelabs/hydra-config-service/blob/dev/src/main/resources/rabbitmq/RabbitMQ%20Documentation.pdf
 
 ## 2. Set up an exchange, queue, and routing key
-Exchanges, queues, and keys can be set up using the GUI that RabbitMQ provides or programmatically using RabbitListenerConfigurer. For the purpose of this setup, the GUI is used.
+Exchanges, queues, and keys can be made using the GUI that RabbitMQ provides or programmatically using RabbitListenerConfigurer. For the purpose of this setup, the GUI is used.
 
 ### 2.1 Create an Exchange
 Go to the Exchange tab.
