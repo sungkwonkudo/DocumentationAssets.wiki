@@ -20,7 +20,7 @@ If running the receiver and sender separately, spring-boot-amqp-receiver should 
 
 ## Explanation
 
-The example sends a message every 3 seconds to the exchange. This is achieved using the @Scheduled annotation, which is never used in Hydra.
+NOTE: The example sends a message every 3 seconds to the exchange. This is achieved using the @Scheduled annotation, which is never used in Hydra.
 
 The **Sender** uses AmqpTemplate to send the message. The class has two basic patterns for sending messages:
  - Send a message.
