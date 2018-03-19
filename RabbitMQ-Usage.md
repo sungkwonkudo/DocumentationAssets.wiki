@@ -41,9 +41,9 @@ These are done using the methods:
 
 ```
 
- - The object being sent is converted to an AMQP byte[] payload type, and sent to the specified exchange. The routing key specifies the queue. If using convertSendAndReceive, the Sender can get a reply back from the Receiver. 
+ - The object being sent is converted to an AMQP byte[] payload type and sent to the specified exchange. The routing key specifies the queue. If using convertSendAndReceive, the Sender can get a reply back from the Receiver. 
 
- - In this case, converSendAndReceive is used. The object that comes back can be processed and used accordingly. 
+ - In this case, **converSendAndReceive** is used. The object that comes back can be processed and used accordingly. 
 
  - The Sender can send other formats such as JSON.
 
@@ -65,9 +65,9 @@ public String receiveMessage(final CustomMessage message) {
 
 ```
 
- - @RabbitListener works similarly to @RequestMapping in Spring MVC. This is also a case of the publisher-subscriber pattern. When an object is sent to an exchange and reaches the queue, it is “published” to any subscriber of the queue “my.queue.name”. The message is taken in as a parameter of the method, which can then be processed and used. In this example, the input expects an Animal class, but this could also be a String containing JSON text.
+ - **@RabbitListener** works similarly to @RequestMapping in Spring MVC. This is also a case of the publisher-subscriber pattern. When an object is sent to an exchange and reaches the queue, it is “published” to any subscriber of the queue “my.queue.name”. The message is taken in as a parameter of the method, which can then be processed and used. In this example, the input expects an Animal class, but this could also be a String containing JSON text.
 
- - Optionally, @RabbitListener also allows the method to reply back to the sender. This is done in its return statement. In the example code, “tested 1” is sent as a reply back to the sender. Hydra leverages this by having services request for information and having subsequent services reply back with relevant data.
+ - Optionally, **@RabbitListener** also allows the method to reply back to the sender. This is done in its return statement. In the example code, “tested 1” is sent as a reply back to the sender. Hydra leverages this by having services request for information and having subsequent services reply back with relevant data.
 
 Many of Hydra’s services use the message to specify CRUD operations. Messages can be sent as JSON. Within the JSON, there is a field called “method”, which specifies the CRUD operation. Using if-statements and switch-cases, along with other fields of the JSON file, the respective methods can be run and thus complete a CRUD operation.
 
@@ -83,8 +83,5 @@ In essence, two files must be modified/created:
 See the [project’s pom.xml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/pom.xml) for the maven dependencies.
 
 In the [application.yml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/src/main/resources/application.yml), the host, port, and credentials should be specified. Note that Hydra does not use a hard-coded application.yml file within each service. It instead uses [hydra-config-service](https://github.com/revaturelabs/hydra-config-service) to link to a private repository containing the configurations.
-
-## Sending a Message
-To send a message
 
 
