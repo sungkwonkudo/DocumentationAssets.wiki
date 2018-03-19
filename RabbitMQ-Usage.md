@@ -39,7 +39,7 @@ The **Receiver** uses an annotation above a method:
 
 Other parameters specifiable, but this is enough for this basic case.
 
-```
+```java
 
 @RabbitListener(queues = MessagingApplication.QUEUE_GENERIC_NAME)
     public String receiveMessage(final Message message) {
