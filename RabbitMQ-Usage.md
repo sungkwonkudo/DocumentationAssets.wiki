@@ -18,7 +18,7 @@ There are many ways to implement RabbitMQ in Java. Hydra opts for a relatively s
 
 If running the receiver and sender separately, **spring-boot-amqp-receiver** should be run first, followed by **spring-boot-amqp-sender**. 
 
-NOTE: The example sends a message every 3 seconds to the exchange. This is achieved using the @Scheduled annotation in CustomMessageSender.java, which is never used in Hydra.
+Please note that the example sends a message every 3 seconds to the exchange. This is achieved using the @Scheduled annotation in CustomMessageSender.java, which is never used in Hydra.
 
 ## Setup
 This setup is based on the premise that there is a working RabbitMQ server. If the RabbitMQ server does not exist yet, go [here](./RabbitMQ-Setup).
@@ -60,7 +60,7 @@ These are done using the methods:
 
  - The Sender can send other objects such as String (or a string of JSON).
 
- - NOTE: CustomMessage is a user defined class.
+ - Please note that CustomMessage is a user defined class.
 
 ### Receiver - CustomMessageListener.java
 The **Receiver** uses an annotation above a method:
