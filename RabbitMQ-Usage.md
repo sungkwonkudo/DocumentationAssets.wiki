@@ -22,6 +22,7 @@ If running the receiver and sender separately, spring-boot-amqp-receiver should 
 
 NOTE: The example sends a message every 3 seconds to the exchange. This is achieved using the @Scheduled annotation, which is never used in Hydra.
 
+### Sender
 The **Sender** uses AmqpTemplate to send the message. The class has two basic patterns for sending messages:
  - Send a message.
  - Send a message and wait for a reply.
@@ -32,10 +33,22 @@ These are done using the methods:
 
 The object being sent is converted to an AMQP byte[] payload type, and sent to the specified exchange. The routing key specifies the queue. If using convertSendAndReceive, the Sender can get a reply back from the Receiver.
 
-The **Receiver** uses the annotation:
+### Receiver
+The **Receiver** uses an annotation above a method:
  - @RabbitListener(queue=”my.queue.name”)
 
 Other parameters specifiable, but this is enough for this basic case.
+
+…
+
+@RabbitListener(queues = MessagingApplication.QUEUE_GENERIC_NAME)
+    public String receiveMessage(final Message message) {
+        log.info("Received message as generic: {}", message.toString());
+        return "tested 1";
+}
+
+…
+
 
 ## Setup
 This setup is based on the premise that there is a working RabbitMQ server. If the RabbitMQ server does not exist yet, go [here](./RabbitMQ-Setup).
