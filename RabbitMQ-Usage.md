@@ -37,7 +37,7 @@ The object being sent is converted to an AMQP byte[] payload type, and sent to t
 The **Receiver** uses an annotation above a method:
  - @RabbitListener(queue=”my.queue.name”)
 
-Other parameters specifiable.
+Other parameters are specifiable.
 
 ```java 
 
@@ -65,8 +65,3 @@ In essence, two files must be modified/created:
 See the [project’s pom.xml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/pom.xml) for the maven dependencies.
 
 In the [application.yml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/src/main/resources/application.yml), the host, port, and credentials should be specified. Note that Hydra does not use a hard-coded application.yml file within each service. It instead uses [hydra-config-service](https://github.com/revaturelabs/hydra-config-service) to link to a private repository containing the configurations.
-
-## Sending a Message
-To send a message
-
-
