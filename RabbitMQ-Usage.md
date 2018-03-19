@@ -37,18 +37,21 @@ The object being sent is converted to an AMQP byte[] payload type, and sent to t
 The **Receiver** uses an annotation above a method:
  - @RabbitListener(queue=”my.queue.name”)
 
-Other parameters specifiable, but this is enough for this basic case.
+Other parameters specifiable.
 
-```java
+```java 
 
-@RabbitListener(queues = MessagingApplication.QUEUE_GENERIC_NAME)
-    public String receiveMessage(final Message message) {
+@RabbitListener(queues = “my.queue.name”)
+public String receiveMessage(final Animal message) {
         log.info("Received message as generic: {}", message.toString());
         return "tested 1";
 }
 
 ```
 
+@RabbitListener works similarly to @RequestMapping in Spring MVC. This is also a case of the publisher-subscriber pattern. In this case, when an object is sent to an exchange and reaches the queue, it is “published” to any subscriber of the queue “my.queue.name”. The message is taken in as a parameter of the method. It can then be used to do whatever processing is necessary.
+
+Optionally, @RabbitListener also allows the method to reply back to the sender. This is done in its return statement. In the example code, “tested 1” is sent as a reply back to the sender. Hydra leverages this by having services request for information and having subsequent services reply back with relevant data.
 
 ## Setup
 This setup is based on the premise that there is a working RabbitMQ server. If the RabbitMQ server does not exist yet, go [here](./RabbitMQ-Setup).
