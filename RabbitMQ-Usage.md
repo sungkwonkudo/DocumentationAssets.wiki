@@ -45,7 +45,7 @@ These are done using the methods:
 
  - In this case, **converSendAndReceive** is used. The object that comes back can be processed and used accordingly. 
 
- - The Sender can send other formats such as JSON.
+ - The Sender can send other objects such as String (or a string of JSON).
 
  - NOTE: CustomMessage is a user defined class.
 
