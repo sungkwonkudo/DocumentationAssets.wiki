@@ -21,7 +21,7 @@ If running the receiver and sender separately, **spring-boot-amqp-receiver** sho
 Please note that the example sends a message every 3 seconds to the exchange. This is achieved using the @Scheduled annotation in CustomMessageSender.java, which is never used in Hydra.
 
 ## Setup
-This setup is based on the premise that there is a working RabbitMQ server. If the RabbitMQ server does not exist yet, go [here](./RabbitMQ-Setup).
+This setup is based on the premise that there is a working RabbitMQ server. If the RabbitMQ server does not exist yet, see [RabbitMQ Setup](./RabbitMQ-Setup).
 
 This setup assumes that the user is using Spring Boot and Maven.
 
