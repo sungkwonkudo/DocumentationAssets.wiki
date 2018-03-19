@@ -20,6 +20,19 @@ If running the receiver and sender separately, **spring-boot-amqp-receiver** sho
 
 NOTE: The example sends a message every 3 seconds to the exchange. This is achieved using the @Scheduled annotation in CustomMessageSender.java, which is never used in Hydra.
 
+## Setup
+This setup is based on the premise that there is a working RabbitMQ server. If the RabbitMQ server does not exist yet, go [here](./RabbitMQ-Setup).
+
+This setup assumes that the user is using Spring Boot and Maven.
+
+In essence, two files must be modified/created:
+ - pom.xml
+ - application.yml
+
+See the [project’s pom.xml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/pom.xml) for the maven dependencies.
+
+In the [application.yml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/src/main/resources/application.yml), the host, port, and credentials should be specified. Note that Hydra does not use a hard-coded application.yml file within each service. It instead uses [hydra-config-service](https://github.com/revaturelabs/hydra-config-service) to link to a private repository containing the configurations.
+
 ## Explanation
 
 ### Sender - CustomMessageSender.java
@@ -71,17 +84,6 @@ public String receiveMessage(final CustomMessage message) {
 
 Many of Hydra’s services use the message to specify CRUD operations. Messages can be sent as JSON. Within the JSON, there is a field called “method”, which specifies the CRUD operation. Using if-statements and switch-cases, along with other fields of the JSON file, the respective methods can be run and thus complete a CRUD operation.
 
-## Setup
-This setup is based on the premise that there is a working RabbitMQ server. If the RabbitMQ server does not exist yet, go [here](./RabbitMQ-Setup).
 
-This setup assumes that the user is using Spring Boot and Maven.
-
-In essence, two files must be modified/created:
- - pom.xml
- - application.yml
-
-See the [project’s pom.xml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/pom.xml) for the maven dependencies.
-
-In the [application.yml](https://github.com/sungkwonkudo/RabbitMQSendReceive/blob/master/spring-boot-amqp-messaging/src/main/resources/application.yml), the host, port, and credentials should be specified. Note that Hydra does not use a hard-coded application.yml file within each service. It instead uses [hydra-config-service](https://github.com/revaturelabs/hydra-config-service) to link to a private repository containing the configurations.
 
 
