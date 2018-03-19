@@ -78,7 +78,7 @@ public String receiveMessage(final CustomMessage message) {
 
 ```
 
- - **@RabbitListener** works similarly to @RequestMapping in Spring MVC. This is also a case of the publisher-subscriber pattern. When an object is sent to an exchange and reaches the queue, it is “published” to any subscriber of the queue “my.queue.name”. The message is taken in as a parameter of the method, which can then be processed and used. In this example, the input expects an Animal class, but this could also be a String containing JSON text.
+ - **@RabbitListener** works similarly to @RequestMapping in Spring MVC. When an object is sent to an exchange and reaches the queue, it is “published” to any subscriber of the queue “my.queue.name”. The message is taken in as a parameter of the method, which can then be processed and used. In this example, the input expects an Animal class, but this could also be a String containing JSON text.
 
  - Optionally, **@RabbitListener** also allows the method to reply back to the sender. This is done in its return statement. In the example code, “tested 1” is sent as a reply back to the sender. Hydra leverages this by having services request for information and having subsequent services reply back with relevant data.
 
