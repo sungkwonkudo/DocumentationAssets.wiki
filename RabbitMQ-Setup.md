@@ -1,6 +1,7 @@
 RabbitMQ version: 3.7.4
+Container: Docker
 
-Erlang: 20.2.4
+Erlang: 20.2.
 
 Date Written: 3/18/2018
 
